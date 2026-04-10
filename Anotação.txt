@@ -1,0 +1,10 @@
+express     -> Para criar o servidor
+cors        -> Para dar acesso no HTML para acessar as rotas do servidor
+dotenv      -> Variaveis de ambiente
+nodemon     -> Para rodar o servidor sem precisar parar
+npm run dev -> Serve para inicializar o servidor
+
+
+Nota: Variaveis de ambiente servem para 
+
+
